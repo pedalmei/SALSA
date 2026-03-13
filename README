@@ -1,0 +1,18 @@
+SALSA (SSD Analysis Launcher Software for Sensor Applications) is a program to do quick plotting and help manage analysis on measurements performed in the SSD setups.
+The program itself is just a collection of scripts. However, the dependencies need to be installed.
+
+Mandatory:
+	# Python 2.7
+	# pyQt4
+
+Shortcut: 
+	# In Ubuntu (and probably other distros), installing the spyder IDE installs everything needed (https://pythonhosted.org/spyder/installation.html#installing-on-linux)
+	# in Windows, the easiest is probably installing the package “Python(x,y)”, installs the spyder IDE (https://python-xy.github.io/)
+
+Needed for the quick plotting:
+	# ROOT
+	# Numpy
+	# Matplotlib (soon to be deprecated)
+	# TRICS for TCT data handling
+
+For those interested in editing the software, the QtDesigner is recommended to create or edit GUI elements.
